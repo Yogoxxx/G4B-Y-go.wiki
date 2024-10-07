@@ -5,7 +5,7 @@ Mais qu'est-ce que Minecraft ?
 Minecraft est un Sandbox 3d cross-plateform si version bedrock, pc si version java
 
 -Histoire
-créé et développé par le Suedois Markus Persson, plus communément appelé Notch et par le studio Mojang en 2009 et sortira officiellement en 2011, Ce jeu a connu un grand succès, en effet en 2023 il a passé la barre des 300 Millions d’exemplaires vendus, ce qui en fait le jeu le plus vendu de tous les temps.
+créé et développé par le [https://fr.wikipedia.org/wiki/Markus_Persson Suedois Markus Persson], plus communément appelé Notch et par le studio Mojang en 2009 et sortira officiellement en 2011, Ce jeu a connu un grand succès, en effet en 2023 il a passé la barre des 300 Millions d’exemplaires vendus, ce qui en fait le jeu le plus vendu de tous les temps.
 En ‘date’; le jeu fut vendu à Microsoft, ce qui déçu 
 
 
