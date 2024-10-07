@@ -6,7 +6,7 @@
 
 ===-Histoire===
 ::*créé et développé par le [https://fr.wikipedia.org/wiki/Markus_Persson Suedois Markus Persson], plus communément appelé Notch et par le studio Mojang en 2009 et sortira officiellement en 2011, Ce jeu a connu un grand succès, en effet en 2023 il a passé la barre des 300 Millions d’exemplaires vendus, ce qui en fait le jeu le plus vendu de tous les temps.
-::*En Septembre 2014, le jeu fut vendu à Microsoft (https://www.forbes.com/profile/markus-persson/), ce qui déçu de Nombreux joueurs de Minecraft, qui prenaient Notch(Alias LE Créateur du jeu) Comme Un Dieu.
+::*En Septembre 2014, le jeu fut vendu à Microsoft ([https://www.forbes.com/profile/markus-persson/ Source]), ce qui déçu de Nombreux joueurs de Minecraft, qui prenaient Notch(Alias LE Créateur du jeu) Comme Un Dieu.
 
 
 ===-Plateformes ===
@@ -35,15 +35,15 @@
 
 ===-Comment jouer à Minecraft ?===
 ::*Il n’y a pas de façon propre de jouer à Minecraft, comme c’est un Sandbox, on peut vraiment faire ce que l’on veut, que ce soit faire des fermes, construire des monuments, battre tous les boss du jeu, ou encore jouer sur des serveurs, avec plusieurs manières différentes de jouer au jeu
-On va s'intéresser à la façon basique du jeu, battre le boss le plus emblématique du jeu, L’Ender Dragon.
+::*On va s'intéresser à la façon basique du jeu, battre le boss le plus emblématique du jeu, L’Ender Dragon.
 Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
-*Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
-**Récupérer des ressources
-**Aller dans la dimension du Nether
-**Récupérer de la poudre de Blaze et des perles de l’end
-**Revenir dans l’overworld et combiner ces ressources
-**Lancer les yeux obtenus et localiser le Portail de l’Ender
-**Casser les cristaux en haut des tours et taper l’Ender Dragon
+::*Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
+::**Récupérer des ressources
+::**Aller dans la dimension du Nether
+::**Récupérer de la poudre de Blaze et des perles de l’end
+::**Revenir dans l’overworld et combiner ces ressources
+::**Lancer les yeux obtenus et localiser le Portail de l’Ender
+::**Casser les cristaux en haut des tours et taper l’Ender Dragon
 
 
 
