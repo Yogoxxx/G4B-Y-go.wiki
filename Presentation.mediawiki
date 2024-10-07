@@ -1,2 +1,3 @@
 Minecraft
 Mais qu'est-ce que Minecraft ?
+Minecraft est un Sandobox ([https://mediawiki.org Sandbox] )
