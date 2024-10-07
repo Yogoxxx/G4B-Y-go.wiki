@@ -36,7 +36,7 @@
 ===-Comment jouer à Minecraft ?===
 ::*Il n’y a pas de façon propre de jouer à Minecraft, comme c’est un Sandbox, on peut vraiment faire ce que l’on veut, que ce soit faire des fermes, construire des monuments, battre tous les boss du jeu, ou encore jouer sur des serveurs, avec plusieurs manières différentes de jouer au jeu
 ::*On va s'intéresser à la façon basique du jeu, battre le boss le plus emblématique du jeu, L’Ender Dragon.
-Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
+::*Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
 ::*Il y a plusieurs grandes étapes à suivre pour Battre ce boss : 
 ::**Récupérer des ressources
 ::**Aller dans la dimension du Nether
