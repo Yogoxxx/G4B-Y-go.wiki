@@ -48,15 +48,15 @@
 ::*Une fois le combat terminé, Vous pouvez admirer la spectaculaire animation du '''Boss''', récupérer '''les orbes d'expérience''', et contempler le trophée obtenu : '''L'oeuf de Dragon'''.
 
 == Sources ==
-:1-Source:  https://fr.wikipedia.org/wiki/Markus_Persson
-:2-Source:  https://fr.wikipedia.org/wiki/Mojang_Studios
-:3-Source:  https://www.forbes.com/profile/markus-persson/
-:4-Source:  https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1
-:5-Source:  https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc
-:6-Source:  https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1
-:7-Source:  https://tlauncher.org/en/
-:8-Source:  https://laruche.websr.fr/
-:9-Source:  https://spartacube.fr/
+:1-Source:   https://fr.wikipedia.org/wiki/Markus_Persson
+:2-Source:   https://fr.wikipedia.org/wiki/Mojang_Studios
+:3-Source:   https://www.forbes.com/profile/markus-persson/
+:4-Source:   https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1
+:5-Source:   https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc
+:6-Source:   https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1
+:7-Source:   https://tlauncher.org/en/
+:8-Source:   https://laruche.websr.fr/
+:9-Source:   https://spartacube.fr/
 :10-Source: https://minecraft.fandom.com/fr/wiki/Le_Nether
 :11-Source: https://minecraft.fandom.com/wiki/Overworld
 :12-Source: https://minecraft.fandom.com/fr/wiki/L'End
