@@ -31,7 +31,7 @@
 ::*La version '''Java''' est la version originale de '''Minecraft''' développée par Les studios de '''Mojang''' pour Windows, MacOs et Linux. C’est la version originale de '''Minecraft'''.
 
 ===-Bedrock===
-::*La version '''Bedrock''' est une version '''cross-plateformes''' de '''Minecraft''', Ces versions de '''Minecraft''' sur '''Switch''','''Playstation''','''Mobile''' et Ordinateur('''Windows''', '''MacOs''' et '''Linux''') Peuvent jouer ensemble, même si utilisateurs de la  version '''Playstation''' sont obligés de payer le '''PS plus''' pour pouvoir jouer en ligne.
+::*La version '''Bedrock''' est une version '''cross-plateformes''' de '''Minecraft''', Ces versions de '''Minecraft''' sur '''Switch''','''Playstation''','''Mobile''' et Ordinateur('''Windows''', '''MacOs''') Peuvent jouer ensemble, même si utilisateurs de la  version '''Playstation''' sont obligés de payer le '''PS plus''' pour pouvoir jouer en ligne.
 
 
 ===-Comment jouer à Minecraft ?===
