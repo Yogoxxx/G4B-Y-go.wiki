@@ -17,32 +17,33 @@
 
 ===-Joueurs===
 
-::*Il y a  différents types de joueurs Minecraft, on va tout d’abord parler des joueurs Legit, et des versions cracks
+::*Il y a  différents types de joueurs '''Minecraft''', on va tout d’abord parler des joueurs '''Legit''', et des versions '''cracks'''.
 ===-Joueurs Legit===
-::*Les joueurs Legit sont les Joueurs qui jouent a Minecraft en ayant payé le Jeu sur [https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc Le site de Minecraft], Ils ont accès à tous les serveurs, et ont toutes les versions du jeu.
+::*Les joueurs '''Legit''' sont les Joueurs qui jouent a '''Minecraft''' en ayant payé le Jeu sur [https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc Le site de Minecraft], Ils ont accès à tous les '''serveurs''', et ont toutes les '''versions''' du jeu.
 
 ===-Joueurs cracks===
-::*Beaucoups de joueurs n’ont pas payé le jeu, et sont appelés les versions crack jouent a Minecraft sans l’avoir payé (pc et mobile)
-::*Selon [https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1 Medium], ils seraient environ 240Millions a jouer a minecraft sans l’avoir payé, notamment en utilisant [https://tlauncher.org/en/ TLlauncheur], ce qui représente environ 5Milliards d’euros de copies, si on estime minecraft à 20euros.
-::*Malheureusement pour ces joueurs, la plupart des serveurs les plus populaires comme par exemple [https://en.wikipedia.org/wiki/Hypixel Hypixel ],[https://laruche.websr.fr/ La ruche ],[https://spartacube.fr/ Spartacube] n’acceptent pas les versions crack.
+::*Beaucoups de '''joueurs''' n’ont pas payé le jeu, et sont appelés les '''versions crack''' , et jouent a '''Minecraft''' sans l’avoir payé (pc et mobile)
+::*Selon [https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1 Medium], ils seraient environ '''240Millions''' a jouer a '''Minecraft''' sans l’avoir payé, notamment en utilisant [https://tlauncher.org/en/ '''TLlauncheur'''], ce qui représente environ '''5Milliards''' d’euros de copies, si on estime '''Minecraft''' à 20euros.
+::*Malheureusement pour ces joueurs, la plupart des '''serveurs''' les plus populaires comme par exemple [https://en.wikipedia.org/wiki/Hypixel '''Hypixel''' ],[https://laruche.websr.fr/ '''La ruche''' ],[https://spartacube.fr/ '''Spartacube'''] n’acceptent pas les versions crack.
 
 ===-Java===
-::*La version Java est la version originale de Minecraft développée par Les studios de Mojang pour Windows, MacOs et Linux. C’est la version originale de Minecraft.
+::*La version '''Java''' est la version originale de '''Minecraft''' développée par Les studios de '''Mojang''' pour Windows, MacOs et Linux. C’est la version originale de '''Minecraft'''.
 
 ===-Bedrock===
-::*La version Bedrock est une version cross-plateform de Minecraft, Ces versions de Minecraft sur Switch,Playstation,Mobile et Ordinateur(windows, MacOs et Linux) Peuvent jouer ensemble, même si les version Playstation sont obligées de payer le PS plus pour pouvoir jouer en ligne
+::*La version '''Bedrock''' est une version '''cross-plateformes''' de '''Minecraft''', Ces versions de '''Minecraft''' sur '''Switch''','''Playstation''','''Mobile''' et Ordinateur('''Windows''', '''MacOs''' et '''Linux''') Peuvent jouer ensemble, même si les version '''Playstation''' sont obligées de payer le '''PS plus''' pour pouvoir jouer en ligne.
 
 
 ===-Comment jouer à Minecraft ?===
-::*Il n’y a pas de façon propre de jouer à Minecraft, comme c’est un Sandbox, on peut vraiment faire ce que l’on veut, que ce soit faire des fermes, construire des monuments, battre tous les boss du jeu, ou encore jouer sur des serveurs, avec plusieurs manières différentes de jouer au jeu
-::*On va s'intéresser à la façon basique du jeu, battre le boss le plus emblématique du jeu, L’Ender Dragon.
-::*Il y a plusieurs grandes étapes à suivre pour Battre ce boss :  
-::**Récupérer des ressources
-::**Aller dans la dimension du Nether
-::**Récupérer de la poudre de Blaze et des perles de l’end
-::**Revenir dans l’overworld et combiner ces ressources
-::**Lancer les yeux obtenus et localiser le Portail de l’Ender
-::**Casser les cristaux en haut des tours et taper l’Ender Dragon
+::*Il n’y a pas de façon propre de jouer à '''Minecraft''', comme c’est un '''Sandbox''', on peut vraiment faire ce que l’on veut, que ce soit faire des fermes, construire des '''Monuments''', battre tous les '''Boss''' du jeu, ou encore jouer sur des '''serveurs''', avec plusieurs manières différentes de jouer au jeu.
+::*On va s'intéresser à la façon basique du jeu, battre le '''Boss''' le plus emblématique du jeu, '''L’Ender Dragon'''.
+::*Il y a plusieurs grandes étapes à suivre pour Battre ce '''Boss''' :  
+::**Récupérer des '''ressources'''
+::**Aller dans la dimension du '''Nether'''
+::**Récupérer de la poudre de '''Blaze''' et des perles de '''l’End'''
+::**Revenir dans '''l’Overworld''' et combiner ces ressources
+::**Lancer les yeux obtenus et localiser le '''Portail de l’Ender'''
+::**Casser les cristaux en haut des tours et taper '''l’Ender Dragon'''
+Une fois le combat terminé, Vous pouvez admirer la spectaculaire animation du '''Boss''', récupérer '''les orbes d'expérience''', et contempler le trophée obtenu : '''L'oeuf de Dragon'''  
 
 
 
