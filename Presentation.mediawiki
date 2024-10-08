@@ -39,12 +39,13 @@
 ::*On va s'intéresser à la façon basique du jeu, battre le '''Boss''' le plus emblématique du jeu, '''L’Ender Dragon'''.
 ::*Il y a plusieurs grandes étapes à suivre pour Battre ce '''Boss''' :  
 ::**Récupérer des '''ressources'''.
-::**Aller dans la dimension du '''Nether'''.
+::**Aller dans la dimension du [https://minecraft.fandom.com/fr/wiki/Le_Nether '''Nether'''].
 ::**Récupérer de la poudre de '''Blaze''' et des perles de '''l’End'''.
 ::**Revenir dans [https://minecraft.fandom.com/wiki/Overworld '''l’Overworld'''] (La Dimension de base) et combiner ces ressources.
 ::**Lancer les yeux obtenus et localiser le '''Portail de l’Ender'''.
+::**Allez dans le '''portail''' une fois complété pour accéder a la '''Dimension''' de [https://minecraft.fandom.com/fr/wiki/L'End '''l'End'''].
 ::**Casser les cristaux en haut des tours et taper '''l’Ender Dragon'''.
-Une fois le combat terminé, Vous pouvez admirer la spectaculaire animation du '''Boss''', récupérer '''les orbes d'expérience''', et contempler le trophée obtenu : '''L'oeuf de Dragon'''.
+::*Une fois le combat terminé, Vous pouvez admirer la spectaculaire animation du '''Boss''', récupérer '''les orbes d'expérience''', et contempler le trophée obtenu : '''L'oeuf de Dragon'''.
 
 
 
