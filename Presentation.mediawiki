@@ -12,7 +12,7 @@
 ===-Plateformes ===
 
 ::*Au début du projet, '''Minecraft''' était simplement un jeu sur navigateur web, par la suite,   
-::*le jeu a été importé sur '''Windows''', '''MacOs''' et '''Linux''' dans sa version '''Java''' puis a eu un portage mobile avec IOS et Android dans sa versions Bedrock, Ou communément appelé '''Minecraft Pocket Edition'''( Acheté par exemple sur [https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1 '''Play Store''']), le jeu est également sortie sur console avec d’abord la xbox 360 mais aussi la Playstation 3, depuis le jeu a été importé sur toutes les consoles qui l’ont suivis même celles du géant Nintendo 
+::*le jeu a été importé sur '''Windows''', '''MacOs''' et '''Linux''' dans sa version '''Java''' puis a eu un portage mobile avec IOS et Android dans sa versions Bedrock, Ou communément appelé '''Minecraft Pocket Edition'''( Acheté par exemple sur [https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1 '''Play Store''']), le jeu est également sorti sur console avec d’abord la Xbox 360, mais aussi la Playstation 3, et depuis le jeu a été importé sur toutes les consoles qui ont suivi, même celles du géant Nintendo.
 
 
 ===-Joueurs===
