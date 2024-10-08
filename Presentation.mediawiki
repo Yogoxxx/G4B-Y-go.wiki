@@ -5,14 +5,14 @@
 ::*Minecraft est un '''Sandbox''' 3d cross-plateformes si version '''Bedrock''', pc si version '''Java'''.
 
 ===-Histoire===
-::*Créé et développé par le [https://fr.wikipedia.org/wiki/Markus_Persson Suedois '''Markus Persson'''], plus communément appelé '''Notch''' et par le studio [https://fr.wikipedia.org/wiki/Mojang_Studios '''Mojang'''] en 2009. '''Minecraft''' sortira officiellement en 2011 et connut un grand succès, en effet en 2023 il a passé la barre des '''300 Millions''' d’exemplaires vendus, ce qui en fait le jeu le plus vendu de tous les temps.
-::*En Septembre 2014, le jeu fut vendu à '''Microsoft''' ([https://www.forbes.com/profile/markus-persson/ ''Source'']), ce qui déçu de Nombreux joueurs de '''Minecraft''', qui prenaient '''Notch'''(Alias LE Créateur du jeu) Comme Un '''Dieu'''.
+::*Créé et développé par le [https://fr.wikipedia.org/wiki/Markus_Persson Suedois '''Markus Persson''']<sup>'''1'''</sup> , plus communément appelé '''Notch''' et par le studio [https://fr.wikipedia.org/wiki/Mojang_Studios '''Mojang''']<sup>'''2'''</sup> en 2009. '''Minecraft''' sortira officiellement en 2011 et connut un grand succès, en effet en 2023 il a passé la barre des '''300 Millions''' d’exemplaires vendus, ce qui en fait le jeu le plus vendu de tous les temps.
+::*En Septembre 2014, le jeu fut vendu à '''Microsoft''' ([https://www.forbes.com/profile/markus-persson/ ''Source'']<sup>'''3'''</sup>), ce qui déçu de Nombreux joueurs de '''Minecraft''', qui prenaient '''Notch'''(Alias LE Créateur du jeu) Comme Un '''Dieu'''.
 
 
 ===-Plateformes ===
 
 ::*Au début du projet, '''Minecraft''' était simplement un jeu sur navigateur web, par la suite,   
-::*le jeu a été importé sur '''Windows''', '''MacOs''' et '''Linux''' dans sa version '''Java''' puis a eu un portage mobile avec IOS et Android dans sa versions Bedrock, Ou communément appelé '''Minecraft Pocket Edition'''( Acheté par exemple sur [https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1 '''Play Store''']). 
+::*le jeu a été importé sur '''Windows''', '''MacOs''' et '''Linux''' dans sa version '''Java''' puis a eu un portage mobile avec IOS et Android dans sa versions Bedrock, Ou communément appelé '''Minecraft Pocket Edition'''( Acheté par exemple sur [https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1 '''Play Store''']<sup>'''4'''</sup>). 
 ::*Le jeu est également sorti sur console avec d’abord la Xbox 360, mais aussi la Playstation 3, et depuis le jeu a été importé sur toutes les consoles qui ont suivi, même celles du géant Nintendo.
 
 
@@ -20,12 +20,12 @@
 
 ::*Il y a  différents types de joueurs '''Minecraft''', on va tout d’abord parler des joueurs '''Legit''', et des versions '''cracks'''.
 ===-Joueurs Legit===
-::*Les joueurs '''Legit''' sont les Joueurs qui jouent a '''Minecraft''' en ayant payé le Jeu sur [https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc Le site de Minecraft], Ils ont accès à tous les '''serveurs''', et ont toutes les '''versions''' du jeu.
+::*Les joueurs '''Legit''' sont les Joueurs qui jouent a '''Minecraft''' en ayant payé le Jeu sur [https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc Le site de Minecraft]<sup>'''5'''</sup>, Ils ont accès à tous les '''serveurs''', et ont toutes les '''versions''' du jeu.
 
 ===-Joueurs cracks===
 ::*Beaucoups de '''joueurs''' n’ont pas payé le jeu, et sont appelés les '''versions crack''' , et jouent a '''Minecraft''' sans l’avoir payé (pc et mobile).
-::*Selon [https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1 Medium], ils seraient environ '''240Millions''' a jouer a '''Minecraft''' sans l’avoir payé, notamment en utilisant [https://tlauncher.org/en/ '''TLlauncheur'''], ce qui représente environ '''5Milliards''' d’euros de copies, si on estime '''Minecraft''' à 20euros.
-::*Malheureusement pour ces joueurs, la plupart des '''serveurs''' les plus populaires comme par exemple [https://en.wikipedia.org/wiki/Hypixel '''Hypixel''' ],[https://laruche.websr.fr/ '''La ruche''' ],[https://spartacube.fr/ '''Spartacube'''] n’acceptent pas les versions crack.
+::*Selon [https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1 Medium]<sup>'''6'''</sup>, ils seraient environ '''240Millions''' a jouer a '''Minecraft''' sans l’avoir payé, notamment en utilisant [https://tlauncher.org/en/ '''TLlauncheur''']<sup>'''7'''</sup>, ce qui représente environ '''5Milliards''' d’euros de copies, si on estime '''Minecraft''' à 20euros.
+::*Malheureusement pour ces joueurs, la plupart des '''serveurs''' les plus populaires comme par exemple [https://en.wikipedia.org/wiki/Hypixel '''Hypixel''' ]<sup>'''7'''</sup>,[https://laruche.websr.fr/ '''La ruche''' ]<sup>'''8'''</sup>,[https://spartacube.fr/ '''Spartacube''']<sup>'''9'''</sup> n’acceptent pas les versions crack.
 
 ===-Java===
 ::*La version '''Java''' est la version originale de '''Minecraft''' développée par Les studios de '''Mojang''' pour Windows, MacOs et Linux. C’est la version originale de '''Minecraft'''.
@@ -39,15 +39,27 @@
 ::*On va s'intéresser à la façon basique du jeu, battre le '''Boss''' le plus emblématique du jeu, '''L’Ender Dragon'''.
 ::*Il y a plusieurs grandes étapes à suivre pour Battre ce '''Boss''' :  
 ::**Récupérer des '''ressources'''.
-::**Aller dans la dimension du [https://minecraft.fandom.com/fr/wiki/Le_Nether '''Nether'''].
+::**Aller dans la dimension du [https://minecraft.fandom.com/fr/wiki/Le_Nether '''Nether''']<sup>'''10'''</sup>.
 ::**Récupérer de la poudre de '''Blaze''' et des perles de '''l’End'''.
-::**Revenir dans [https://minecraft.fandom.com/wiki/Overworld '''l’Overworld'''] (La Dimension de base) et combiner ces ressources.
+::**Revenir dans [https://minecraft.fandom.com/wiki/Overworld '''l’Overworld''']<sup>'''11'''</sup> (La Dimension de base) et combiner ces ressources.
 ::**Lancer les yeux obtenus et localiser le '''Portail de l’Ender'''.
-::**Allez dans le '''portail''' une fois complété pour accéder a la '''Dimension''' de [https://minecraft.fandom.com/fr/wiki/L'End '''l'End'''].
+::**Allez dans le '''portail''' une fois complété pour accéder a la '''Dimension''' de [https://minecraft.fandom.com/fr/wiki/L'End '''l'End''']<sup>'''12'''</sup>.
 ::**Casser les cristaux en haut des tours et taper '''l’Ender Dragon'''.
 ::*Une fois le combat terminé, Vous pouvez admirer la spectaculaire animation du '''Boss''', récupérer '''les orbes d'expérience''', et contempler le trophée obtenu : '''L'oeuf de Dragon'''.
 
-
+== Sources ==
+1-Source:  https://fr.wikipedia.org/wiki/Markus_Persson
+2-Source:  https://fr.wikipedia.org/wiki/Mojang_Studios
+3-Source:  https://www.forbes.com/profile/markus-persson/
+4-Source:  https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en-US&pli=1
+5-Source:  https://www.minecraft.net/fr-fr/store/minecraft-deluxe-collection-pc
+6-Source:  https://medium.com/@paulorogmelo/minecraft-piracy-dataset-2e2d81276fd1
+7-Source:  https://tlauncher.org/en/
+8-Source:  https://laruche.websr.fr/
+9-Source:  https://spartacube.fr/
+10-Source: https://minecraft.fandom.com/fr/wiki/Le_Nether
+11-Source: https://minecraft.fandom.com/wiki/Overworld
+12-Source: https://minecraft.fandom.com/fr/wiki/L'End
 
 
 
